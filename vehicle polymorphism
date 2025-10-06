@@ -1,0 +1,39 @@
+# Example of Polymorphism using BMW and Ferrari classes
+
+class BMW:
+    def car_model(self):
+        print("This is a BMW X5.")
+
+    def top_speed(self):
+        print("BMW X5 top speed is 250 km/h.")
+
+    def fuel_type(self):
+        print("BMW X5 uses petrol.")
+
+
+class Ferrari:
+    def car_model(self):
+        print("This is a Ferrari 488 GTB.")
+
+    def top_speed(self):
+        print("Ferrari 488 GTB top speed is 330 km/h.")
+
+    def fuel_type(self):
+        print("Ferrari 488 GTB uses premium petrol.")
+
+
+# Common interface function
+def car_details(car):
+    car.car_model()
+    car.top_speed()
+    car.fuel_type()
+    print("-" * 40)
+
+
+# Create objects of both classes
+bmw_car = BMW()
+ferrari_car = Ferrari()
+
+# Demonstrate polymorphism
+for car in (bmw_car, ferrari_car):
+    car_details(car)
